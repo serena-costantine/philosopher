@@ -1,0 +1,41 @@
+./philo 1 200 200 200 
+-> philospher 1 takes a fork and dies after 200 ms 
+
+./philo 2 800 200 200 
+-> no philosopher dies 
+
+./philo 5 800 200 200 
+-> no philosopher dies
+
+./philo 5 800 200 200  7 
+-> the program stop when each philosopher has eaten 7 times // % ./philo 5 800 200 200 7 | grep "is eating" | wc -l
+
+./philo 4 410 200 200 
+-> no philosopher dies
+
+./philo 4 310 200 200 
+-> a philosopher die
+
+./philo 4 500 200 1.2 
+-> invalid argument
+
+./philo 4 -500 200 200 
+-> invalid argument
+
+./philo 4 500 200 2147483647 
+-> a philosopher dies after 500 ms
+
+./philo 4 2147483647 200 200 
+-> no philosopher dies
+
+./philo 4 214748364732 200 200 
+-> invalid argument
+
+./philo 4 200 210 200 
+-> a philospher dies, it should display the death before 210 ms 
+
+./philo 5 800 200 150 
+-> no philosopher dies 
+
+./philo 4 310 200 100
+-> 310 2 died
